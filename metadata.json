@@ -1,0 +1,6 @@
+{
+  "name": "Hawk Eye Esports",
+  "description": "The official platform for Hawk Eye, the Free Fire #1 Guild, featuring tournaments, leaderboards, custom pages, team details, player profiles, and esports analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
